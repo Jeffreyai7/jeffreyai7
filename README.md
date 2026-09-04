@@ -1,70 +1,66 @@
+# Hi, I'm Jeffrey Irukeh 👋
 
+**Full-Stack Developer building fast, polished web apps end-to-end — from pixel-perfect UI to the APIs and databases behind it.**
 
-# 👋 Hi there, I'm Jeffrey Irukeh
+I build with **React, Next.js, TypeScript, and Tailwind CSS** on the frontend, and **Node.js, Express, NestJS, MongoDB, and MySQL** on the backend — designing data models, building REST APIs, and shipping secure auth flows (JWT, OAuth) alongside the interfaces that consume them. That range means I can own a feature from database schema to deployed UI, unblock teammates on either side of the stack, and turn ideas into production-ready products — solo or on a team.
 
-I'm a Front-End Developer passionate about building clean, scalable, and user-friendly web applications. My go-to tools are React, Next.js, TypeScript, and Tailwind CSS, but I don’t stop there. I also have a strong working knowledge of backend technologies like Express, NestJS, MySQL, and MongoDB, which helps me build apps with full-stack awareness.
-
----
-
-## 🚀 Tech Stack
-
-### 🧑‍💻 Frontend
-- React / Next.js
-- TypeScript
-- Tailwind CSS
-- HTML / CSS / JavaScript
-- Framer Motion
-- React Hook Form & Zod (for form validation)
-
-### 🧠 Backend (Working Knowledge)
-- Node.js, Express.js
-- NestJS
-- MongoDB, MySQL
-- REST APIs
-- JWT Auth & 3rd-party integrations (e.g., Google OAuth)
+🔭 Currently sharpening my systems-design and microservices skills to keep leveling up as a full-stack engineer.
+⚡ Fun fact: I care as much about *how* code reads as whether it runs — clean, testable code is non-negotiable for me.
 
 ---
 
-## 📂 Projects
+## 🛠️ Tech Stack
 
-### 🌟 Featured
-- **HNG Internship Project** – Collaborated with cross-functional teams to build a real-world restaurant service app under tight deadlines.[https://www.visit.menu]
-  
-- **Multi-Step Ticket Booking App** – Built using React, react-hook-form, TailwindCSS, Zod, and Framer Motion for fluid UX and robust validation. Includes immediate ticket rendering and deletion logic.[https://hngx-stage2-conference-ticket.vercel.app/]
-  
-- Kanban Board App – Collaboratively designed and built an interactive Kanban board using Figma, React, and Django REST Framework. The application features a clean, intuitive UI/UX and supports drag-and-drop task management for seamless workflow organization. [https://kanban-board-manager.vercel.app/]
+**Frontend**
+`React` `Next.js` `TypeScript` `Tailwind CSS` `JavaScript (ES6+)` `HTML/CSS` `Framer Motion` `React Hook Form` `Zod`
 
+**Backend**
+`Node.js` `Express.js` `NestJS` `MongoDB` `MySQL` `REST APIs` `JWT Auth` `OAuth (Google & 3rd-party)`
 
-Would you like to see more? Check out my pinned repositories below ⬇️
-
----
-
-## 📜 Certifications
-
-- 🎓 [HNG Internship –Proficiency In Frontend Certification](https://drive.google.com/file/d/1-qxLazm9wSEXp8BieF_zdDM7Wxl6bRZo/view?usp=drive_link)
-- 🎓 [Web Development BootCamp – DYEN](https://drive.google.com/file/d/1wjjo_9Vb0MQm_LzWmae4nypsoOB9UvEI/view)
-- 🎓 [Frontend Development Libraries – FreeCodeCamp](https://www.freecodecamp.org/certification/Jirukeh/front-end-development-libraries)
-- 🎓 [Javascript Algorithms and Data Structures (Beta) – FreeCodeCamp](https://www.freecodecamp.org/certification/Jirukeh/javascript-algorithms-and-data-structures-v8)
-- 🎓 [Legacy Javascript Algorithms and Data Structures](https://www.freecodecamp.org/certification/Jirukeh/javascript-algorithms-and-data-structures)
-- 🎓 [Responsive Web Design – FreeCodeCamp](https://www.freecodecamp.org/certification/Jirukeh/responsive-web-design)
-
+**Tooling**
+`Git/GitHub` `Vercel` `Figma`
 
 ---
 
-## 🎯 Currently Focusing On:
-- Deepening backend skills (NestJS, Microservices)
-- Building full-stack projects
-- Writing cleaner, more testable code
-- Exploring system design fundamentals
+## 🌟 Featured Projects
+
+**[Multi-Step Ticket Booking App](https://hngx-stage2-conference-ticket.vercel.app/)**
+Conference ticket flow built with React, React Hook Form, Zod, and Tailwind CSS. Multi-step form validation, real-time ticket rendering, and smooth Framer Motion transitions for a polished UX.
+
+**[Kanban Board App](https://kanban-board-manager.vercel.app/)**
+Full-stack task management board with drag-and-drop workflows — designed in Figma, built end-to-end with a React frontend consuming a Django REST Framework API.
+
+**[Restaurant Service App — HNG Internship](https://www.visit.menu)**
+Collaborated with a cross-functional remote team to ship a real-world restaurant ordering app under tight sprint deadlines, working across design handoff, API integration, and UI implementation.
+
+📌 More projects on my pinned repositories below ⬇️
+
+---
+
+## 🎓 Certifications
+
+- HNG Internship — [Proficiency in Frontend Development](https://drive.google.com/file/d/1-qxLazm9wSEXp8BieF_zdDM7Wxl6bRZo/view?usp=drive_link)
+- DYEN — [Web Development Bootcamp](https://drive.google.com/file/d/1wjjo_9Vb0MQm_LzWmae4nypsoOB9UvEI/view)
+- freeCodeCamp — [Frontend Development Libraries](https://www.freecodecamp.org/certification/Jirukeh/front-end-development-libraries)
+- freeCodeCamp — [JavaScript Algorithms and Data Structures](https://www.freecodecamp.org/certification/Jirukeh/javascript-algorithms-and-data-structures-v8)
+- freeCodeCamp — [Legacy JavaScript Algorithms and Data Structures](https://www.freecodecamp.org/certification/Jirukeh/javascript-algorithms-and-data-structures)
+- freeCodeCamp — [Responsive Web Design](https://www.freecodecamp.org/certification/Jirukeh/responsive-web-design)
+
+---
+
+## 📈 GitHub Stats
+
+<!--
+Optional: drop in a stats widget for extra visual polish, e.g.:
+![Jeffrey's GitHub stats](https://github-readme-stats.vercel.app/api?username=your-github-username&show_icons=true&theme=default)
+-->
 
 ---
 
 ## 🤝 Let's Connect
 
 - 💼 [LinkedIn](https://www.linkedin.com/in/your-linkedin)
-- 📫 Email: jirukeh@gmail.com
+- 📫 jirukeh@gmail.com
+- 🌍 Open to front-end and full-stack opportunities
 
----
-
-> "Code with clarity. Design with purpose. Build with integrity."
-
+> Code with clarity. Design with purpose. Build with integrity.
