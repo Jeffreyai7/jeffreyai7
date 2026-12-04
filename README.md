@@ -44,7 +44,7 @@ Real-time dashboard in Next.js, TypeScript and Tailwind CSS showing network late
 
 ## 🌟 Other Featured Projects
 
-**[Restaurant Service App — HNG Internship](https://www.visit.menu)**
+**[Restaurant Service App — HNG Internship](https://usemenucard.com/)**
 Shipped a real-world restaurant ordering app with a cross-functional remote team under tight sprint deadlines, covering design handoff, API integration and UI implementation.
 
 **[Multi-Step Ticket Booking App](https://hngx-stage2-conference-ticket.vercel.app/)**
